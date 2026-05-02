@@ -126,7 +126,7 @@ docker run hello-world
 
 ---
 
-# ⑧ Compose テスト
+## ⑧ Compose テスト
 
 ```bash
 mkdir testapp && cd testapp
