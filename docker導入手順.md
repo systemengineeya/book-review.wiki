@@ -133,7 +133,7 @@ mkdir testapp && cd testapp
 nano compose.yaml
 ```
 
-内容：
+### 内容
 
 ```yaml
 services:
@@ -143,7 +143,7 @@ services:
       - "8080:80"
 ```
 
-起動：
+### 起動
 
 ```bash
 docker compose up -d
@@ -155,8 +155,14 @@ Windowsブラウザで：
 http://localhost:8080
 ```
 
-停止：
+### 停止  
+※コンテナが削除されるがvolumeにデータは保持されるため問題なし
 
 ```bash
 docker compose down
+```
+
+### volumeごと完全削除
+```bash
+docker compose down -v
 ```
